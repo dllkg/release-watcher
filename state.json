@@ -1,12 +1,12 @@
 {
-  "langgenius/dify:release": "1.20.0",
+  "langgenius/dify:release": "1.21.0",
   "ggml-org/llama.cpp:release": "v1.1.1",
   "certd/certd:release": "v1.47.2",
   "nginx/nginx:release": "release-1.31.11",
   "qdrant/qdrant:release": "v1.20.3",
   "rustfs/rustfs:tag": "v1.0.0-beta.1",
   "Rem0o/FanControl.Releases:release": "V288",
-  "searxng/searxng:packages": "2026.12.6-410179429",
+  "searxng/searxng:packages": "2026.12.11-810901eb5",
   "laurent22/joplin-android:release": "android-v3.7.12",
   "BerriAI/litellm:release": "v1.113.2",
   "zbezj/HEU_KMS_Activator:release": "65.0.1",
@@ -20,7 +20,7 @@
   "valkey-io/valkey:release": "9.2.2",
   "DevXDojo/MrRSS:release": "v1.4.2",
   "qishibo/AnotherRedisDesktopManager:release": "v1.7.6",
-  "prometheus/prometheus:release": "v3.16.0",
+  "prometheus/prometheus:release": "v3.17.0",
   "marktext/marktext:release": "v0.24.0",
   "notepad-plus-plus/notepad-plus-plus:release": "v8.9.9.1",
   "docmirror/dev-sidecar:release": "v2.3.5"
