@@ -1,6 +1,6 @@
 {
   "langgenius/dify:release": "1.21.0",
-  "ggml-org/llama.cpp:release": "v1.1.1",
+  "ggml-org/llama.cpp:release": "v1.2.0",
   "certd/certd:release": "v1.47.2",
   "nginx/nginx:release": "release-1.31.11",
   "qdrant/qdrant:release": "v1.20.4",
