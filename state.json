@@ -3,7 +3,7 @@
   "ggml-org/llama.cpp:release": "v1.2.0",
   "certd/certd:release": "v1.48.0",
   "nginx/nginx:release": "release-1.31.11",
-  "qdrant/qdrant:release": "v1.20.4",
+  "qdrant/qdrant:release": "v1.21.0",
   "rustfs/rustfs:tag": "v1.0.0-beta.1",
   "Rem0o/FanControl.Releases:release": "V289",
   "searxng/searxng:packages": "2026.12.20-7338ddb46",
